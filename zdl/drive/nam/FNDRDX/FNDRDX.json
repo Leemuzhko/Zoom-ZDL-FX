@@ -1,0 +1,7 @@
+{
+  "name": "FENDER DX",
+  "inDeviceFileName": "FNDRDX.ZDL",
+  "iconFile": "FNDRDX.png",
+  "descriptionEng": "Fender Deluxe Reverb NAM with cabinet. User reports working on MS-70CDR; other models untested.",
+  "descriptionRus": "NAM Fender Deluxe Reverb с кабинетом. По сообщению пользователя работает на MS-70CDR; остальные модели не проверены."
+}

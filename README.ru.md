@@ -41,7 +41,7 @@ MS-50G · MS-70CDR · MS-60B · G1on · G1Xon · B1on<br>
 | --- | --- | ---: | --- |
 | Filter (2) | HYBRID IR | 5 | [Каталог](zdl/filter/hybrid-ir/README.ru.md) |
 | Filter (2) | Загрузчики DUAL IR | 4 | [Каталог](zdl/filter/DUAL-IR/README.ru.md) |
-| Drive (3) | Экспериментальные NAM-модели | 2 | [Каталог](zdl/drive/nam/README.ru.md) |
+| Drive (3) | Экспериментальные NAM-модели | 3 | [Каталог](zdl/drive/nam/README.ru.md) |
 | GuitarAmp (4) | Модифицированные гитарные усилители | 6 | [Каталог](zdl/guitar-amp/modified-amps/README.ru.md) |
 | SFX (7) | SYNTHESIS SYNx2 | 1 | [Каталог](zdl/sfx/synthesis/README.ru.md) |
 | PedalOperated (11) | Игры | 1 | [Каталог](zdl/pedal-operated/games/README.ru.md) |

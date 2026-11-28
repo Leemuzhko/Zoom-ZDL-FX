@@ -231,6 +231,15 @@
         "en": "DINO RUN — a footswitch-controlled dinosaur runner with saved Sound and a per-preset high score. Requires MS-70CDR firmware: works on MS-70CDR and on MS-50G/MS-60B running that firmware. Does not work with native MS-50G/MS-60B firmware or on the G1on/B1on family. The author reports no harm to G1on/B1on pedals.",
         "ru": "DINO RUN — игра с динозавром, управлением футсвичем, сохраняемым звуком и рекордом пресета. Требуется прошивка MS-70CDR: работает на MS-70CDR и на MS-50G/MS-60B с этой прошивкой. С родными прошивками MS-50G/MS-60B и на семействе G1on/B1on не работает. По сообщению автора, вреда педалям G1on/B1on не наносит."
       }
+    },
+    {
+      "name": "FNDRDX",
+      "project": "nam",
+      "path": "zdl/drive/nam/FNDRDX",
+      "description": {
+        "en": "Fender Deluxe Reverb amp + cabinet, A2 Lite NAM. User reports working on MS-70CDR; other models untested.",
+        "ru": "NAM A2 Lite: Fender Deluxe Reverb с кабинетом. По сообщению пользователя работает на MS-70CDR; остальные модели не проверены."
+      }
     }
   ]
 }

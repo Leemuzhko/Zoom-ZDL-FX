@@ -19,5 +19,6 @@ The DSP cost reported for the NAM effects in this project is not accurate and do
 | --- | --- | --- | --- | --- | --- |
 | <img src="cards/NAMPLEX.png" alt="NAMPLEX" width="128" height="96"> | NAM PLEXI - experimental | Drive (3) | 580 | 1.00 | [NAMPLEX.ZIP](https://github.com/Leemuzhko/Zoom-ZDL-FX/releases/latest/download/NAMPLEX.zip) |
 | <img src="cards/NAM5150.png" alt="NAM5150" width="128" height="96"> | NAM 5150  - experimental | Drive (3) | 581 | 1.00 | [NAM5150.ZIP](https://github.com/Leemuzhko/Zoom-ZDL-FX/releases/latest/download/NAM5150.zip) |
+| <img src="cards/FNDRDX.png" alt="FENDER DX" width="128" height="96"> | Fender Deluxe Reverb amp + cabinet, A2 Lite NAM. User reports working on MS-70CDR; other models untested. | Drive (3) | 1176 | 0.01 | [FNDRDX.ZIP](https://github.com/Leemuzhko/Zoom-ZDL-FX/releases/latest/download/FNDRDX.zip) |
 
 <!-- END GENERATED EFFECT CATALOG -->
